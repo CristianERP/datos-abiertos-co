@@ -4,8 +4,8 @@
     "ministerio": "Ministerio de Hacienda y Crédito Público",
     "dataset_id": "5phs-yqfw",
     "fuente": "https://www.datos.gov.co/d/5phs-yqfw",
-    "fetched_at": "2026-12-03T12:24:50.856535+00:00",
-    "row_count": 2944,
+    "fetched_at": "2026-12-04T18:51:10.663838+00:00",
+    "row_count": 2976,
     "consulta_soql": {
       "select": "anio, nombremes, sector, sum(apropiacionvigente) as apropiacion_vigente, sum(compromisos) as compromisos, sum(obligaciones) as obligaciones, sum(pagos) as pagos\n",
       "group": "anio, nombremes, sector",
@@ -25932,6 +25932,294 @@
       "compromisos": "6293519744973.00",
       "obligaciones": "2543346736035.00",
       "pagos": "2540469730231.00"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "AGRICULTURA Y DESARROLLO RURAL",
+      "apropiacion_vigente": "3742333056915",
+      "compromisos": "4889556415187",
+      "obligaciones": "3672751220460",
+      "pagos": "3662360805921"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "AMBIENTE Y DESARROLLO SOSTENIBLE",
+      "apropiacion_vigente": "1430103504613",
+      "compromisos": "1546524394780",
+      "obligaciones": "1104823072804",
+      "pagos": "1101269333754"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "CIENCIA, TECNOLOGÍA E INNOVACIÓN",
+      "apropiacion_vigente": "374351137330",
+      "compromisos": "257919856108",
+      "obligaciones": "151915821031",
+      "pagos": "151915821031"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "COMERCIO, INDUSTRIA Y TURISMO",
+      "apropiacion_vigente": "1706008476406",
+      "compromisos": "1669162142867",
+      "obligaciones": "1184973215495",
+      "pagos": "1182416430104"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "CONGRESO DE LA REPUBLICA",
+      "apropiacion_vigente": "1634304443273",
+      "compromisos": "1573362421448",
+      "obligaciones": "1426941296646",
+      "pagos": "1413743135141"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "CULTURA",
+      "apropiacion_vigente": "1116123785163",
+      "compromisos": "1315367235644",
+      "obligaciones": "995965423980",
+      "pagos": "995440850323"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "DEFENSA Y POLICIA",
+      "apropiacion_vigente": "68911268276600",
+      "compromisos": "64732225397836",
+      "obligaciones": "59031595497566",
+      "pagos": "58823634504614"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "DEPORTE Y RECREACION",
+      "apropiacion_vigente": "493818281681",
+      "compromisos": "587982834861",
+      "obligaciones": "498375072794",
+      "pagos": "498225072794"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "EDUCACION",
+      "apropiacion_vigente": "88222747858476",
+      "compromisos": "84301960111965",
+      "obligaciones": "80928673409466",
+      "pagos": "80732673720606"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "EMPLEO PUBLICO",
+      "apropiacion_vigente": "626842427473",
+      "compromisos": "520917111664",
+      "obligaciones": "433151020295",
+      "pagos": "429707162755"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "FISCALIA",
+      "apropiacion_vigente": "7299165229020",
+      "compromisos": "6629525169127",
+      "obligaciones": "6202828356340",
+      "pagos": "6198969442171"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "HACIENDA",
+      "apropiacion_vigente": "27301897139599",
+      "compromisos": "25436933252300",
+      "obligaciones": "22165894308295",
+      "pagos": "19017823313953"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "IGUALDAD Y EQUIDAD",
+      "apropiacion_vigente": "11787617474114",
+      "compromisos": "11754482909961",
+      "obligaciones": "10350615231612",
+      "pagos": "10347881000460"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "INCLUSION SOCIAL Y RECONCILIACION",
+      "apropiacion_vigente": "12736515953445",
+      "compromisos": "14280167669458",
+      "obligaciones": "10454867645981",
+      "pagos": "10054655711354"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "INFORMACION ESTADISTICA",
+      "apropiacion_vigente": "766637081264",
+      "compromisos": "929013937930",
+      "obligaciones": "810991392004",
+      "pagos": "810989501249"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "INTELIGENCIA",
+      "apropiacion_vigente": "164105289009",
+      "compromisos": "143312901794",
+      "obligaciones": "134108829297",
+      "pagos": "134069599692"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "INTERIOR",
+      "apropiacion_vigente": "4602300644507",
+      "compromisos": "5216718709698",
+      "obligaciones": "3973373710003",
+      "pagos": "3967803486526"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "JUSTICIA Y DEL DERECHO",
+      "apropiacion_vigente": "5019661923142",
+      "compromisos": "5306886480739",
+      "obligaciones": "4441583409359",
+      "pagos": "4403088597251"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "MINAS Y ENERGIA",
+      "apropiacion_vigente": "13030254398784",
+      "compromisos": "13054899747829",
+      "obligaciones": "11333354927409",
+      "pagos": "11288487723196"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "ORGANISMOS DE CONTROL",
+      "apropiacion_vigente": "4959894588441",
+      "compromisos": "4538497888376",
+      "obligaciones": "3987401341050",
+      "pagos": "3908995581468"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "PLANEACION",
+      "apropiacion_vigente": "1731961350221",
+      "compromisos": "1867178752970",
+      "obligaciones": "1539882834691",
+      "pagos": "1535432230171"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "PRESIDENCIA DE LA REPUBLICA",
+      "apropiacion_vigente": "9642936662551",
+      "compromisos": "11810004177529",
+      "obligaciones": "4083435043638",
+      "pagos": "4078402770520"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "RAMA JUDICIAL",
+      "apropiacion_vigente": "11108446852568",
+      "compromisos": "9682002271132",
+      "obligaciones": "9131312607674",
+      "pagos": "9128331436132"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "REGISTRADURIA",
+      "apropiacion_vigente": "6320548176744",
+      "compromisos": "5966714975944",
+      "obligaciones": "5709181736767",
+      "pagos": "5708167464021"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "RELACIONES EXTERIORES",
+      "apropiacion_vigente": "1951787705523",
+      "compromisos": "1705374707012",
+      "obligaciones": "1489942693900",
+      "pagos": "1486558751202"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "SALUD Y PROTECCION SOCIAL",
+      "apropiacion_vigente": "78822261242286",
+      "compromisos": "74052490123865",
+      "obligaciones": "68375347637097",
+      "pagos": "67944604828314"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "SERVICIO DE LA DEUDA PUBLICA NACIONAL",
+      "apropiacion_vigente": "93191505905792",
+      "compromisos": "80669793642611",
+      "obligaciones": "80610755448994",
+      "pagos": "80419424470194"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "SISTEMA INTEGRAL DE VERDAD, JUSTICIA, REPARACIÓN Y NO REPETICIÓN",
+      "apropiacion_vigente": "996076909439",
+      "compromisos": "1011387936300",
+      "obligaciones": "950680070120",
+      "pagos": "950530532650"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES",
+      "apropiacion_vigente": "2184600833579",
+      "compromisos": "2548152543688",
+      "obligaciones": "2234514924959",
+      "pagos": "2174739287312"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "TRABAJO",
+      "apropiacion_vigente": "56469811047585",
+      "compromisos": "52079618657261",
+      "obligaciones": "51039990918929",
+      "pagos": "51030483391801"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "TRANSPORTE",
+      "apropiacion_vigente": "17707184473233",
+      "compromisos": "21254940808354",
+      "obligaciones": "12062937497598",
+      "pagos": "10930557743504"
+    },
+    {
+      "anio": "2026",
+      "nombremes": "Noviembre",
+      "sector": "VIVIENDA, CIUDAD Y TERRITORIO",
+      "apropiacion_vigente": "7181004631133",
+      "compromisos": "8692121596681",
+      "obligaciones": "5543573950772",
+      "pagos": "5540425219086"
     },
     {
       "anio": "2026",
