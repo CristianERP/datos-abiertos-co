@@ -4,7 +4,7 @@
     "ministerio": "Ministerio de Defensa Nacional / Policía Nacional",
     "dataset_id": "nxbk-nikm",
     "fuente": "https://www.datos.gov.co/d/nxbk-nikm",
-    "fetched_at": "2026-12-08T21:50:48.406195+00:00",
+    "fetched_at": "2026-12-10T00:44:01.777053+00:00",
     "row_count": 3879,
     "consulta_soql": {
       "select": "date_extract_y(fecha_hecho) as anio, date_extract_m(fecha_hecho) as mes_num, departamento, sum(cantidad) as total_casos\n",
