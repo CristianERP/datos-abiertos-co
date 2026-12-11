@@ -4,7 +4,7 @@
     "ministerio": "Ministerio de Defensa Nacional / Policía Nacional",
     "dataset_id": "csb4-y6v2",
     "fuente": "https://www.datos.gov.co/d/csb4-y6v2",
-    "fetched_at": "2026-12-10T00:43:30.202843+00:00",
+    "fetched_at": "2026-12-11T03:09:27.745259+00:00",
     "row_count": 3995,
     "consulta_soql": {
       "select": "date_extract_y(fecha_hecho) as anio, date_extract_m(fecha_hecho) as mes_num, departamento, sum(cantidad) as total_casos\n",
