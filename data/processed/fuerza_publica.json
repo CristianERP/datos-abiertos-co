@@ -4,8 +4,8 @@
     "ministerio": "Ministerio de Defensa Nacional / Policía Nacional",
     "dataset_id": "8rpn-wpty",
     "fuente": "https://www.datos.gov.co/d/8rpn-wpty",
-    "fetched_at": "2026-12-16T04:42:11.503364+00:00",
-    "row_count": 2679,
+    "fetched_at": "2026-12-16T19:50:39.574196+00:00",
+    "row_count": 2702,
     "consulta_soql": {
       "select": "date_extract_y(fecha_hecho) as anio, date_extract_m(fecha_hecho) as mes_num, departamento, accion, sum(cantidad) as total\n",
       "group": "anio, mes_num, departamento, accion",
@@ -16587,7 +16587,7 @@
       "mes": "Mayo",
       "mes_num": 5,
       "departamento": "ANTIOQUIA",
-      "heridos": 8,
+      "heridos": 9,
       "asesinados": 3
     },
     {
@@ -16645,6 +16645,14 @@
       "departamento": "GUAVIARE",
       "heridos": 4,
       "asesinados": 5
+    },
+    {
+      "anio": "2026",
+      "mes": "Mayo",
+      "mes_num": 5,
+      "departamento": "HUILA",
+      "heridos": 2,
+      "asesinados": 0
     },
     {
       "anio": "2026",
@@ -17074,14 +17082,6 @@
       "anio": "2026",
       "mes": "Septiembre",
       "mes_num": 9,
-      "departamento": "NARIÑO",
-      "heridos": 0,
-      "asesinados": 1
-    },
-    {
-      "anio": "2026",
-      "mes": "Septiembre",
-      "mes_num": 9,
       "departamento": "NORTE DE SANTANDER",
       "heridos": 6,
       "asesinados": 6
@@ -17092,7 +17092,7 @@
       "mes_num": 9,
       "departamento": "PUTUMAYO",
       "heridos": 1,
-      "asesinados": 1
+      "asesinados": 2
     },
     {
       "anio": "2026",
@@ -17156,7 +17156,7 @@
       "mes_num": 10,
       "departamento": "CAUCA",
       "heridos": 7,
-      "asesinados": 2
+      "asesinados": 3
     },
     {
       "anio": "2026",
@@ -17171,16 +17171,8 @@
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "CHOCO",
-      "heridos": 19,
+      "heridos": 28,
       "asesinados": 0
-    },
-    {
-      "anio": "2026",
-      "mes": "Octubre",
-      "mes_num": 10,
-      "departamento": "CORDOBA",
-      "heridos": 0,
-      "asesinados": 1
     },
     {
       "anio": "2026",
@@ -17189,6 +17181,14 @@
       "departamento": "HUILA",
       "heridos": 4,
       "asesinados": 3
+    },
+    {
+      "anio": "2026",
+      "mes": "Octubre",
+      "mes_num": 10,
+      "departamento": "MAGDALENA",
+      "heridos": 1,
+      "asesinados": 1
     },
     {
       "anio": "2026",
@@ -17220,6 +17220,126 @@
       "mes_num": 10,
       "departamento": "VALLE DEL CAUCA",
       "heridos": 13,
+      "asesinados": 2
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "ANTIOQUIA",
+      "heridos": 11,
+      "asesinados": 1
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "ARAUCA",
+      "heridos": 4,
+      "asesinados": 1
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "BOGOTA D.C.",
+      "heridos": 2,
+      "asesinados": 0
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "BOLIVAR",
+      "heridos": 71,
+      "asesinados": 5
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CASANARE",
+      "heridos": 0,
+      "asesinados": 2
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CAUCA",
+      "heridos": 1,
+      "asesinados": 3
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CESAR",
+      "heridos": 4,
+      "asesinados": 0
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CHOCO",
+      "heridos": 3,
+      "asesinados": 3
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CORDOBA",
+      "heridos": 1,
+      "asesinados": 0
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "LA GUAJIRA",
+      "heridos": 0,
+      "asesinados": 1
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "META",
+      "heridos": 1,
+      "asesinados": 0
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "NARIÑO",
+      "heridos": 3,
+      "asesinados": 0
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "NORTE DE SANTANDER",
+      "heridos": 12,
+      "asesinados": 5
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "PUTUMAYO",
+      "heridos": 1,
+      "asesinados": 0
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "VALLE DEL CAUCA",
+      "heridos": 11,
       "asesinados": 2
     }
   ]

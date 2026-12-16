@@ -4,8 +4,8 @@
     "ministerio": "Ministerio de Defensa Nacional / Policía Nacional",
     "dataset_id": "g228-vp9d",
     "fuente": "https://www.datos.gov.co/d/g228-vp9d",
-    "fetched_at": "2026-12-16T04:44:09.460010+00:00",
-    "row_count": 4521,
+    "fetched_at": "2026-12-16T19:53:33.257928+00:00",
+    "row_count": 4558,
     "consulta_soql": {
       "select": "date_extract_y(fecha_hecho) as anio, date_extract_m(fecha_hecho) as mes_num, departamento, sum(cantidad) as total_casos\n",
       "group": "anio, mes_num, departamento",
@@ -29230,7 +29230,7 @@
       "mes": "Enero",
       "mes_num": 1,
       "departamento": "ANTIOQUIA",
-      "total_casos": 444.70962
+      "total_casos": 444.29172
     },
     {
       "anio": "2026",
@@ -29321,7 +29321,7 @@
       "mes": "Enero",
       "mes_num": 1,
       "departamento": "CHOCO",
-      "total_casos": 152.83497
+      "total_casos": 152.46817
     },
     {
       "anio": "2026",
@@ -29440,7 +29440,7 @@
       "mes": "Enero",
       "mes_num": 1,
       "departamento": "SANTANDER",
-      "total_casos": 561.23376
+      "total_casos": 562.23376
     },
     {
       "anio": "2026",
@@ -29482,7 +29482,7 @@
       "mes": "Febrero",
       "mes_num": 2,
       "departamento": "ANTIOQUIA",
-      "total_casos": 6435.73625
+      "total_casos": 6435.45325
     },
     {
       "anio": "2026",
@@ -29622,7 +29622,7 @@
       "mes": "Febrero",
       "mes_num": 2,
       "departamento": "LA GUAJIRA",
-      "total_casos": 1008.6066
+      "total_casos": 1008.3936
     },
     {
       "anio": "2026",
@@ -29671,7 +29671,7 @@
       "mes": "Febrero",
       "mes_num": 2,
       "departamento": "QUINDIO",
-      "total_casos": 580.5926
+      "total_casos": 580.4691
     },
     {
       "anio": "2026",
@@ -29734,14 +29734,14 @@
       "mes": "Marzo",
       "mes_num": 3,
       "departamento": "AMAZONAS",
-      "total_casos": 1816.331
+      "total_casos": 1023.331
     },
     {
       "anio": "2026",
       "mes": "Marzo",
       "mes_num": 3,
       "departamento": "ANTIOQUIA",
-      "total_casos": 2637.48719
+      "total_casos": 2636.64519
     },
     {
       "anio": "2026",
@@ -29769,7 +29769,7 @@
       "mes": "Marzo",
       "mes_num": 3,
       "departamento": "BOLIVAR",
-      "total_casos": 264.8647
+      "total_casos": 264.2901
     },
     {
       "anio": "2026",
@@ -29860,7 +29860,7 @@
       "mes": "Marzo",
       "mes_num": 3,
       "departamento": "HUILA",
-      "total_casos": 3724.82737
+      "total_casos": 3724.73127
     },
     {
       "anio": "2026",
@@ -29888,14 +29888,14 @@
       "mes": "Marzo",
       "mes_num": 3,
       "departamento": "META",
-      "total_casos": 1250.463
+      "total_casos": 1249.535
     },
     {
       "anio": "2026",
       "mes": "Marzo",
       "mes_num": 3,
       "departamento": "NARIÑO",
-      "total_casos": 45.7473
+      "total_casos": 45.8653
     },
     {
       "anio": "2026",
@@ -30000,7 +30000,7 @@
       "mes": "Abril",
       "mes_num": 4,
       "departamento": "ANTIOQUIA",
-      "total_casos": 3706.4806
+      "total_casos": 3705.1006
     },
     {
       "anio": "2026",
@@ -30021,7 +30021,7 @@
       "mes": "Abril",
       "mes_num": 4,
       "departamento": "ATLANTICO",
-      "total_casos": 105.5661
+      "total_casos": 105.2291
     },
     {
       "anio": "2026",
@@ -30035,7 +30035,7 @@
       "mes": "Abril",
       "mes_num": 4,
       "departamento": "BOLIVAR",
-      "total_casos": 100.2551
+      "total_casos": 100.8297
     },
     {
       "anio": "2026",
@@ -30105,7 +30105,7 @@
       "mes": "Abril",
       "mes_num": 4,
       "departamento": "COSTA RICA",
-      "total_casos": 2702.02
+      "total_casos": 1351.02
     },
     {
       "anio": "2026",
@@ -30238,7 +30238,7 @@
       "mes": "Abril",
       "mes_num": 4,
       "departamento": "VALLE DEL CAUCA",
-      "total_casos": 3946.2367
+      "total_casos": 3946.1367
     },
     {
       "anio": "2026",
@@ -30266,7 +30266,7 @@
       "mes": "Mayo",
       "mes_num": 5,
       "departamento": "ANTIOQUIA",
-      "total_casos": 5624.49848
+      "total_casos": 5624.24848
     },
     {
       "anio": "2026",
@@ -30343,7 +30343,7 @@
       "mes": "Mayo",
       "mes_num": 5,
       "departamento": "CHOCO",
-      "total_casos": 1099.01614
+      "total_casos": 1098.92846
     },
     {
       "anio": "2026",
@@ -30392,7 +30392,7 @@
       "mes": "Mayo",
       "mes_num": 5,
       "departamento": "HUILA",
-      "total_casos": 1561.96006
+      "total_casos": 1561.78456
     },
     {
       "anio": "2026",
@@ -30406,7 +30406,7 @@
       "mes": "Mayo",
       "mes_num": 5,
       "departamento": "MAGDALENA",
-      "total_casos": 56.10887
+      "total_casos": 56.07887
     },
     {
       "anio": "2026",
@@ -30427,7 +30427,7 @@
       "mes": "Mayo",
       "mes_num": 5,
       "departamento": "NORTE DE SANTANDER",
-      "total_casos": 1296.79864
+      "total_casos": 1296.72864
     },
     {
       "anio": "2026",
@@ -30441,14 +30441,14 @@
       "mes": "Mayo",
       "mes_num": 5,
       "departamento": "PUTUMAYO",
-      "total_casos": 10062.596
+      "total_casos": 44.025
     },
     {
       "anio": "2026",
       "mes": "Mayo",
       "mes_num": 5,
       "departamento": "QUINDIO",
-      "total_casos": 415.488
+      "total_casos": 415.2863
     },
     {
       "anio": "2026",
@@ -30497,7 +30497,7 @@
       "mes": "Mayo",
       "mes_num": 5,
       "departamento": "VALLE DEL CAUCA",
-      "total_casos": 13104.56998
+      "total_casos": 13104.66998
     },
     {
       "anio": "2026",
@@ -30546,7 +30546,7 @@
       "mes": "Junio",
       "mes_num": 6,
       "departamento": "BOLIVAR",
-      "total_casos": 65.0196
+      "total_casos": 65.0396
     },
     {
       "anio": "2026",
@@ -30574,7 +30574,7 @@
       "mes": "Junio",
       "mes_num": 6,
       "departamento": "CASANARE",
-      "total_casos": 7.6781
+      "total_casos": 7.9191
     },
     {
       "anio": "2026",
@@ -30616,7 +30616,7 @@
       "mes": "Junio",
       "mes_num": 6,
       "departamento": "CUNDINAMARCA",
-      "total_casos": 537.4032
+      "total_casos": 538.1792
     },
     {
       "anio": "2026",
@@ -30651,7 +30651,7 @@
       "mes": "Junio",
       "mes_num": 6,
       "departamento": "HUILA",
-      "total_casos": 914.00552
+      "total_casos": 913.72922
     },
     {
       "anio": "2026",
@@ -30686,7 +30686,7 @@
       "mes": "Junio",
       "mes_num": 6,
       "departamento": "NORTE DE SANTANDER",
-      "total_casos": 43.4197
+      "total_casos": 43.4061
     },
     {
       "anio": "2026",
@@ -30742,7 +30742,7 @@
       "mes": "Junio",
       "mes_num": 6,
       "departamento": "SANTANDER",
-      "total_casos": 76.19267
+      "total_casos": 74.03464
     },
     {
       "anio": "2026",
@@ -30791,7 +30791,7 @@
       "mes": "Julio",
       "mes_num": 7,
       "departamento": "ANTIOQUIA",
-      "total_casos": 1514.51359
+      "total_casos": 1514.2886
     },
     {
       "anio": "2026",
@@ -30819,7 +30819,7 @@
       "mes": "Julio",
       "mes_num": 7,
       "departamento": "BOLIVAR",
-      "total_casos": 129.8607
+      "total_casos": 129.7707
     },
     {
       "anio": "2026",
@@ -30847,7 +30847,7 @@
       "mes": "Julio",
       "mes_num": 7,
       "departamento": "CASANARE",
-      "total_casos": 37.6259
+      "total_casos": 37.6288
     },
     {
       "anio": "2026",
@@ -30980,7 +30980,7 @@
       "mes": "Julio",
       "mes_num": 7,
       "departamento": "SANTANDER",
-      "total_casos": 115.50018
+      "total_casos": 93.94439
     },
     {
       "anio": "2026",
@@ -31015,14 +31015,14 @@
       "mes": "Agosto",
       "mes_num": 8,
       "departamento": "AMAZONAS",
-      "total_casos": 3947.164
+      "total_casos": 3846.164
     },
     {
       "anio": "2026",
       "mes": "Agosto",
       "mes_num": 8,
       "departamento": "ANTIOQUIA",
-      "total_casos": 3769.90891
+      "total_casos": 3771.90891
     },
     {
       "anio": "2026",
@@ -31036,14 +31036,14 @@
       "mes": "Agosto",
       "mes_num": 8,
       "departamento": "ATLANTICO",
-      "total_casos": 107.137
+      "total_casos": 107.111
     },
     {
       "anio": "2026",
       "mes": "Agosto",
       "mes_num": 8,
       "departamento": "BOGOTA D.C.",
-      "total_casos": 2397.475
+      "total_casos": 2397.548
     },
     {
       "anio": "2026",
@@ -31127,7 +31127,7 @@
       "mes": "Agosto",
       "mes_num": 8,
       "departamento": "CUNDINAMARCA",
-      "total_casos": 40.07032
+      "total_casos": 40.03032
     },
     {
       "anio": "2026",
@@ -31162,21 +31162,21 @@
       "mes": "Agosto",
       "mes_num": 8,
       "departamento": "MAGDALENA",
-      "total_casos": 23.0072
+      "total_casos": 22.8662
     },
     {
       "anio": "2026",
       "mes": "Agosto",
       "mes_num": 8,
       "departamento": "META",
-      "total_casos": 74.3433
+      "total_casos": 77.9673
     },
     {
       "anio": "2026",
       "mes": "Agosto",
       "mes_num": 8,
       "departamento": "NARIÑO",
-      "total_casos": 400.835
+      "total_casos": 402.1
     },
     {
       "anio": "2026",
@@ -31232,7 +31232,7 @@
       "mes": "Agosto",
       "mes_num": 8,
       "departamento": "SANTANDER",
-      "total_casos": 125.68397
+      "total_casos": 127.26997
     },
     {
       "anio": "2026",
@@ -31253,7 +31253,7 @@
       "mes": "Agosto",
       "mes_num": 8,
       "departamento": "VALLE DEL CAUCA",
-      "total_casos": 10693.37363
+      "total_casos": 10726.63563
     },
     {
       "anio": "2026",
@@ -31281,7 +31281,7 @@
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "ANTIOQUIA",
-      "total_casos": 870.14039
+      "total_casos": 869.62799
     },
     {
       "anio": "2026",
@@ -31295,28 +31295,28 @@
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "ATLANTICO",
-      "total_casos": 288.123
+      "total_casos": 288.683
     },
     {
       "anio": "2026",
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "BOGOTA D.C.",
-      "total_casos": 169.2941
+      "total_casos": 169.6941
     },
     {
       "anio": "2026",
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "BOLIVAR",
-      "total_casos": 56.42
+      "total_casos": 55.42
     },
     {
       "anio": "2026",
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "BOYACA",
-      "total_casos": 60.20525
+      "total_casos": 59.70525
     },
     {
       "anio": "2026",
@@ -31337,14 +31337,14 @@
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "CASANARE",
-      "total_casos": 7.8835
+      "total_casos": 6.9692
     },
     {
       "anio": "2026",
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "CAUCA",
-      "total_casos": 3933.518
+      "total_casos": 3934.518
     },
     {
       "anio": "2026",
@@ -31372,7 +31372,7 @@
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "CUNDINAMARCA",
-      "total_casos": 2043.3977
+      "total_casos": 2042.9027
     },
     {
       "anio": "2026",
@@ -31414,28 +31414,28 @@
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "META",
-      "total_casos": 101.0832
+      "total_casos": 101.5142
     },
     {
       "anio": "2026",
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "NARIÑO",
-      "total_casos": 32.018
+      "total_casos": 31.118
     },
     {
       "anio": "2026",
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "NORTE DE SANTANDER",
-      "total_casos": 52.3726
+      "total_casos": 52.4886
     },
     {
       "anio": "2026",
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "PANAMA",
-      "total_casos": 6832.0
+      "total_casos": 3830.0
     },
     {
       "anio": "2026",
@@ -31449,7 +31449,7 @@
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "QUINDIO",
-      "total_casos": 41.4075
+      "total_casos": 41.469
     },
     {
       "anio": "2026",
@@ -31470,7 +31470,7 @@
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "SANTANDER",
-      "total_casos": 140.25302
+      "total_casos": 163.08
     },
     {
       "anio": "2026",
@@ -31491,7 +31491,7 @@
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "VALLE DEL CAUCA",
-      "total_casos": 6146.04794
+      "total_casos": 6146.53694
     },
     {
       "anio": "2026",
@@ -31511,43 +31511,50 @@
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
+      "departamento": "AGUAS INTERNACIONALES",
+      "total_casos": 5000.0
+    },
+    {
+      "anio": "2026",
+      "mes": "Octubre",
+      "mes_num": 10,
       "departamento": "AMAZONAS",
-      "total_casos": 2.931
+      "total_casos": 1.986
     },
     {
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "ANTIOQUIA",
-      "total_casos": 490.8581
+      "total_casos": 489.898
     },
     {
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "ARAUCA",
-      "total_casos": 3104.1885
+      "total_casos": 3103.6085
     },
     {
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "ATLANTICO",
-      "total_casos": 61.3922
+      "total_casos": 67.1092
     },
     {
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "BOGOTA D.C.",
-      "total_casos": 1298.37256
+      "total_casos": 1319.08696
     },
     {
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "BOLIVAR",
-      "total_casos": 60.6491
+      "total_casos": 58.7301
     },
     {
       "anio": "2026",
@@ -31561,7 +31568,7 @@
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "CALDAS",
-      "total_casos": 126.71965
+      "total_casos": 127.99745
     },
     {
       "anio": "2026",
@@ -31582,7 +31589,7 @@
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "CAUCA",
-      "total_casos": 7669.78627
+      "total_casos": 7669.74627
     },
     {
       "anio": "2026",
@@ -31596,14 +31603,14 @@
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "CHOCO",
-      "total_casos": 398.13336
+      "total_casos": 701.83336
     },
     {
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "CORDOBA",
-      "total_casos": 37.405
+      "total_casos": 37.41
     },
     {
       "anio": "2026",
@@ -31617,7 +31624,7 @@
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "CUNDINAMARCA",
-      "total_casos": 6154.67274
+      "total_casos": 6154.76274
     },
     {
       "anio": "2026",
@@ -31638,35 +31645,35 @@
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "HUILA",
-      "total_casos": 618.43426
+      "total_casos": 618.60216
     },
     {
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "LA GUAJIRA",
-      "total_casos": 19.918
+      "total_casos": 17.918
     },
     {
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "MAGDALENA",
-      "total_casos": 35.1416
+      "total_casos": 35.2066
     },
     {
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "META",
-      "total_casos": 467.4571
+      "total_casos": 467.0209
     },
     {
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "NARIÑO",
-      "total_casos": 9406.393
+      "total_casos": 9548.393
     },
     {
       "anio": "2026",
@@ -31674,6 +31681,13 @@
       "mes_num": 10,
       "departamento": "NORTE DE SANTANDER",
       "total_casos": 274.34392
+    },
+    {
+      "anio": "2026",
+      "mes": "Octubre",
+      "mes_num": 10,
+      "departamento": "PANAMA",
+      "total_casos": 5216.66
     },
     {
       "anio": "2026",
@@ -31708,28 +31722,28 @@
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "SANTANDER",
-      "total_casos": 194.00836
+      "total_casos": 193.51636
     },
     {
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "SUCRE",
-      "total_casos": 8.125
+      "total_casos": 8.069
     },
     {
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "TOLIMA",
-      "total_casos": 32.799
+      "total_casos": 21.7673
     },
     {
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "VALLE DEL CAUCA",
-      "total_casos": 1837.64307
+      "total_casos": 1453.92407
     },
     {
       "anio": "2026",
@@ -31742,8 +31756,253 @@
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
+      "departamento": "VENEZUELA",
+      "total_casos": 1727.4
+    },
+    {
+      "anio": "2026",
+      "mes": "Octubre",
+      "mes_num": 10,
       "departamento": "VICHADA",
       "total_casos": 0.028
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "AMAZONAS",
+      "total_casos": 1.467
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "ANTIOQUIA",
+      "total_casos": 1181.81755
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "ARAUCA",
+      "total_casos": 528.5252
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "ATLANTICO",
+      "total_casos": 55.2656
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "BOGOTA D.C.",
+      "total_casos": 541.7149
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "BOLIVAR",
+      "total_casos": 24.1243
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "BOYACA",
+      "total_casos": 21.58419
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CALDAS",
+      "total_casos": 1218.53198
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CAQUETA",
+      "total_casos": 93.4794
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CASANARE",
+      "total_casos": 52.6067
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CAUCA",
+      "total_casos": 3878.258
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CESAR",
+      "total_casos": 12.5065
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CHOCO",
+      "total_casos": 5.38265
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CORDOBA",
+      "total_casos": 382.2651
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "COSTA RICA",
+      "total_casos": 6365.13
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CUNDINAMARCA",
+      "total_casos": 2209.1005
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "GUAINIA",
+      "total_casos": 0.2059
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "GUAVIARE",
+      "total_casos": 2.786
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "HUILA",
+      "total_casos": 9205.4501
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "LA GUAJIRA",
+      "total_casos": 385.787
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "MAGDALENA",
+      "total_casos": 11.4961
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "META",
+      "total_casos": 22.7657
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "NARIÑO",
+      "total_casos": 1656.944
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "NORTE DE SANTANDER",
+      "total_casos": 147.38508
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "PANAMA",
+      "total_casos": 914.0
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "PUTUMAYO",
+      "total_casos": 4265.66
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "QUINDIO",
+      "total_casos": 28.85173
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "RISARALDA",
+      "total_casos": 48.6384
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "SAN ANDRES ISLAS",
+      "total_casos": 24.334
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "SANTANDER",
+      "total_casos": 67.95011
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "SUCRE",
+      "total_casos": 1.274
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "TOLIMA",
+      "total_casos": 14.1963
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "VALLE DEL CAUCA",
+      "total_casos": 3824.61855
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "VICHADA",
+      "total_casos": 728.2
     }
   ]
 }

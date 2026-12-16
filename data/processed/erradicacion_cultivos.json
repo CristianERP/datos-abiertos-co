@@ -4,8 +4,8 @@
     "ministerio": "Ministerio de Defensa Nacional / Policía Nacional",
     "dataset_id": "p72f-qcvk",
     "fuente": "https://www.datos.gov.co/d/p72f-qcvk",
-    "fetched_at": "2026-12-16T04:44:13.724900+00:00",
-    "row_count": 1569,
+    "fetched_at": "2026-12-16T19:53:38.404226+00:00",
+    "row_count": 1573,
     "consulta_soql": {
       "select": "date_extract_y(fecha_hecho) as anio, date_extract_m(fecha_hecho) as mes_num, departamento, sum(cantidad) as total_casos\n",
       "group": "anio, mes_num, departamento",
@@ -11054,6 +11054,34 @@
       "mes_num": 10,
       "departamento": "SANTANDER",
       "total_casos": 3.178
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "BOLIVAR",
+      "total_casos": 299.062
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "NARIÑO",
+      "total_casos": 212.2932
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "PUTUMAYO",
+      "total_casos": 695.6838
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "SANTANDER",
+      "total_casos": 1.965
     }
   ]
 }

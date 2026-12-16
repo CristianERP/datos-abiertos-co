@@ -4,8 +4,8 @@
     "ministerio": "Ministerio de Defensa Nacional / Policía Nacional",
     "dataset_id": "yi5j-5fe9",
     "fuente": "https://www.datos.gov.co/d/yi5j-5fe9",
-    "fetched_at": "2026-12-16T04:43:46.649064+00:00",
-    "row_count": 2085,
+    "fetched_at": "2026-12-16T19:52:58.563514+00:00",
+    "row_count": 2101,
     "consulta_soql": {
       "select": "date_extract_y(fecha_hecho) as anio, date_extract_m(fecha_hecho) as mes_num, departamento, sum(cantidad) as total_casos\n",
       "group": "anio, mes_num, departamento",
@@ -13452,7 +13452,7 @@
       "mes": "Enero",
       "mes_num": 1,
       "departamento": "BOGOTA D.C.",
-      "total_casos": 4
+      "total_casos": 1
     },
     {
       "anio": "2026",
@@ -13501,7 +13501,7 @@
       "mes": "Enero",
       "mes_num": 1,
       "departamento": "GUAVIARE",
-      "total_casos": 8
+      "total_casos": 4
     },
     {
       "anio": "2026",
@@ -13564,7 +13564,7 @@
       "mes": "Febrero",
       "mes_num": 2,
       "departamento": "BOGOTA D.C.",
-      "total_casos": 4
+      "total_casos": 2
     },
     {
       "anio": "2026",
@@ -13620,7 +13620,7 @@
       "mes": "Febrero",
       "mes_num": 2,
       "departamento": "GUAVIARE",
-      "total_casos": 4
+      "total_casos": 1
     },
     {
       "anio": "2026",
@@ -13746,7 +13746,7 @@
       "mes": "Marzo",
       "mes_num": 3,
       "departamento": "GUAVIARE",
-      "total_casos": 6
+      "total_casos": 5
     },
     {
       "anio": "2026",
@@ -13802,14 +13802,14 @@
       "mes": "Marzo",
       "mes_num": 3,
       "departamento": "VALLE DEL CAUCA",
-      "total_casos": 13
+      "total_casos": 12
     },
     {
       "anio": "2026",
       "mes": "Abril",
       "mes_num": 4,
       "departamento": "ANTIOQUIA",
-      "total_casos": 9
+      "total_casos": 8
     },
     {
       "anio": "2026",
@@ -13823,7 +13823,7 @@
       "mes": "Abril",
       "mes_num": 4,
       "departamento": "BOGOTA D.C.",
-      "total_casos": 2
+      "total_casos": 1
     },
     {
       "anio": "2026",
@@ -13864,13 +13864,6 @@
       "anio": "2026",
       "mes": "Abril",
       "mes_num": 4,
-      "departamento": "GUAVIARE",
-      "total_casos": 1
-    },
-    {
-      "anio": "2026",
-      "mes": "Abril",
-      "mes_num": 4,
       "departamento": "HUILA",
       "total_casos": 5
     },
@@ -13900,7 +13893,7 @@
       "mes": "Abril",
       "mes_num": 4,
       "departamento": "VALLE DEL CAUCA",
-      "total_casos": 22
+      "total_casos": 21
     },
     {
       "anio": "2026",
@@ -13921,7 +13914,7 @@
       "mes": "Mayo",
       "mes_num": 5,
       "departamento": "BOGOTA D.C.",
-      "total_casos": 2
+      "total_casos": 1
     },
     {
       "anio": "2026",
@@ -13956,7 +13949,7 @@
       "mes": "Mayo",
       "mes_num": 5,
       "departamento": "CESAR",
-      "total_casos": 2
+      "total_casos": 3
     },
     {
       "anio": "2026",
@@ -13998,7 +13991,7 @@
       "mes": "Mayo",
       "mes_num": 5,
       "departamento": "META",
-      "total_casos": 3
+      "total_casos": 2
     },
     {
       "anio": "2026",
@@ -14012,7 +14005,7 @@
       "mes": "Mayo",
       "mes_num": 5,
       "departamento": "NORTE DE SANTANDER",
-      "total_casos": 26
+      "total_casos": 25
     },
     {
       "anio": "2026",
@@ -14040,7 +14033,7 @@
       "mes": "Junio",
       "mes_num": 6,
       "departamento": "ANTIOQUIA",
-      "total_casos": 3
+      "total_casos": 2
     },
     {
       "anio": "2026",
@@ -14131,14 +14124,14 @@
       "mes": "Junio",
       "mes_num": 6,
       "departamento": "VALLE DEL CAUCA",
-      "total_casos": 10
+      "total_casos": 8
     },
     {
       "anio": "2026",
       "mes": "Julio",
       "mes_num": 7,
       "departamento": "ANTIOQUIA",
-      "total_casos": 10
+      "total_casos": 8
     },
     {
       "anio": "2026",
@@ -14187,7 +14180,7 @@
       "mes": "Julio",
       "mes_num": 7,
       "departamento": "CAUCA",
-      "total_casos": 33
+      "total_casos": 34
     },
     {
       "anio": "2026",
@@ -14263,13 +14256,6 @@
       "anio": "2026",
       "mes": "Julio",
       "mes_num": 7,
-      "departamento": "RISARALDA",
-      "total_casos": 5
-    },
-    {
-      "anio": "2026",
-      "mes": "Julio",
-      "mes_num": 7,
       "departamento": "SANTANDER",
       "total_casos": 1
     },
@@ -14306,7 +14292,7 @@
       "mes": "Agosto",
       "mes_num": 8,
       "departamento": "BOGOTA D.C.",
-      "total_casos": 2
+      "total_casos": 1
     },
     {
       "anio": "2026",
@@ -14320,7 +14306,7 @@
       "mes": "Agosto",
       "mes_num": 8,
       "departamento": "CALDAS",
-      "total_casos": 1
+      "total_casos": 2
     },
     {
       "anio": "2026",
@@ -14369,7 +14355,7 @@
       "mes": "Agosto",
       "mes_num": 8,
       "departamento": "GUAVIARE",
-      "total_casos": 3
+      "total_casos": 1
     },
     {
       "anio": "2026",
@@ -14404,7 +14390,7 @@
       "mes": "Agosto",
       "mes_num": 8,
       "departamento": "NORTE DE SANTANDER",
-      "total_casos": 23
+      "total_casos": 24
     },
     {
       "anio": "2026",
@@ -14432,7 +14418,14 @@
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "ARAUCA",
-      "total_casos": 5
+      "total_casos": 4
+    },
+    {
+      "anio": "2026",
+      "mes": "Septiembre",
+      "mes_num": 9,
+      "departamento": "BOGOTA D.C.",
+      "total_casos": 1
     },
     {
       "anio": "2026",
@@ -14460,7 +14453,7 @@
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "CAUCA",
-      "total_casos": 31
+      "total_casos": 34
     },
     {
       "anio": "2026",
@@ -14523,21 +14516,21 @@
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "NORTE DE SANTANDER",
-      "total_casos": 17
+      "total_casos": 18
     },
     {
       "anio": "2026",
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "SANTANDER",
-      "total_casos": 3
+      "total_casos": 2
     },
     {
       "anio": "2026",
       "mes": "Septiembre",
       "mes_num": 9,
       "departamento": "TOLIMA",
-      "total_casos": 1
+      "total_casos": 2
     },
     {
       "anio": "2026",
@@ -14551,7 +14544,7 @@
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "ANTIOQUIA",
-      "total_casos": 2
+      "total_casos": 3
     },
     {
       "anio": "2026",
@@ -14565,7 +14558,7 @@
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "BOGOTA D.C.",
-      "total_casos": 2
+      "total_casos": 1
     },
     {
       "anio": "2026",
@@ -14600,7 +14593,7 @@
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "CAUCA",
-      "total_casos": 34
+      "total_casos": 35
     },
     {
       "anio": "2026",
@@ -14648,6 +14641,13 @@
       "anio": "2026",
       "mes": "Octubre",
       "mes_num": 10,
+      "departamento": "META",
+      "total_casos": 1
+    },
+    {
+      "anio": "2026",
+      "mes": "Octubre",
+      "mes_num": 10,
       "departamento": "NARIÑO",
       "total_casos": 7
     },
@@ -14656,7 +14656,7 @@
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "NORTE DE SANTANDER",
-      "total_casos": 15
+      "total_casos": 16
     },
     {
       "anio": "2026",
@@ -14670,7 +14670,119 @@
       "mes": "Octubre",
       "mes_num": 10,
       "departamento": "VALLE DEL CAUCA",
-      "total_casos": 8
+      "total_casos": 7
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "ANTIOQUIA",
+      "total_casos": 4
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "ARAUCA",
+      "total_casos": 6
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "BOGOTA D.C.",
+      "total_casos": 1
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "BOLIVAR",
+      "total_casos": 3
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CASANARE",
+      "total_casos": 1
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CAUCA",
+      "total_casos": 24
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CESAR",
+      "total_casos": 6
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CHOCO",
+      "total_casos": 5
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "CUNDINAMARCA",
+      "total_casos": 1
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "HUILA",
+      "total_casos": 11
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "META",
+      "total_casos": 5
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "NARIÑO",
+      "total_casos": 7
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "NORTE DE SANTANDER",
+      "total_casos": 15
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "PUTUMAYO",
+      "total_casos": 1
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "TOLIMA",
+      "total_casos": 5
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "VALLE DEL CAUCA",
+      "total_casos": 16
     }
   ]
 }

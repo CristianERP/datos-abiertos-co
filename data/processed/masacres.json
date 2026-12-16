@@ -4,8 +4,8 @@
     "ministerio": "Ministerio de Defensa Nacional / Policía Nacional",
     "dataset_id": "u8eq-92tb",
     "fuente": "https://www.datos.gov.co/d/u8eq-92tb",
-    "fetched_at": "2026-12-16T04:44:14.959444+00:00",
-    "row_count": 359,
+    "fetched_at": "2026-12-16T19:53:39.883130+00:00",
+    "row_count": 366,
     "consulta_soql": {
       "select": "date_extract_y(fecha_hecho) as anio, date_extract_m(fecha_hecho) as mes_num, departamento, sum(casos) as casos, sum(victimas) as victimas\n",
       "group": "anio, mes_num, departamento",
@@ -2587,7 +2587,7 @@
       "mes_num": 3,
       "departamento": "SANTANDER",
       "casos": 2,
-      "victimas": 6
+      "victimas": 7
     },
     {
       "anio": "2026",
@@ -2940,6 +2940,62 @@
       "departamento": "HUILA",
       "casos": 2,
       "victimas": 8
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "ANTIOQUIA",
+      "casos": 2,
+      "victimas": 7
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "BOGOTA D.C.",
+      "casos": 1,
+      "victimas": 3
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "BOLIVAR",
+      "casos": 2,
+      "victimas": 6
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "NORTE DE SANTANDER",
+      "casos": 2,
+      "victimas": 6
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "SANTANDER",
+      "casos": 1,
+      "victimas": 3
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "TOLIMA",
+      "casos": 1,
+      "victimas": 4
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "departamento": "VALLE DEL CAUCA",
+      "casos": 1,
+      "victimas": 3
     }
   ]
 }

@@ -4,8 +4,8 @@
     "ministerio": "Ministerio de Defensa Nacional / Policía Nacional",
     "dataset_id": "m98b-cdys",
     "fuente": "https://www.datos.gov.co/d/m98b-cdys",
-    "fetched_at": "2026-12-16T04:43:47.257646+00:00",
-    "row_count": 159,
+    "fetched_at": "2026-12-16T19:53:01.173675+00:00",
+    "row_count": 163,
     "consulta_soql": {
       "select": "date_extract_y(fecha_hecho) as anio, date_extract_m(fecha_hecho) as mes_num, departamento, sum(cantidad) as total_casos\n",
       "group": "anio, mes_num, departamento",
@@ -952,21 +952,45 @@
     },
     {
       "anio": "2026",
+      "mes_num": "5",
+      "departamento": "VALLE DEL CAUCA",
+      "total_casos": "1"
+    },
+    {
+      "anio": "2026",
       "mes_num": "6",
       "departamento": "VALLE DEL CAUCA",
       "total_casos": "1"
     },
     {
       "anio": "2026",
+      "mes_num": "7",
+      "departamento": "BOYACA",
+      "total_casos": "1"
+    },
+    {
+      "anio": "2026",
       "mes_num": "9",
       "departamento": "VALLE DEL CAUCA",
-      "total_casos": "1"
+      "total_casos": "2"
     },
     {
       "anio": "2026",
       "mes_num": "10",
       "departamento": "VALLE DEL CAUCA",
       "total_casos": "2"
+    },
+    {
+      "anio": "2026",
+      "mes_num": "11",
+      "departamento": "CAUCA",
+      "total_casos": "3"
+    },
+    {
+      "anio": "2026",
+      "mes_num": "11",
+      "departamento": "VALLE DEL CAUCA",
+      "total_casos": "3"
     }
   ]
 }
