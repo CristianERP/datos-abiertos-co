@@ -4,8 +4,8 @@
     "ministerio": "Ministerio de Hacienda y Crédito Público",
     "dataset_id": "22f3-gynv",
     "fuente": "https://www.datos.gov.co/d/22f3-gynv",
-    "fetched_at": "2026-12-21T19:43:44.151348+00:00",
-    "row_count": 658,
+    "fetched_at": "2026-12-24T17:07:16.358858+00:00",
+    "row_count": 665,
     "consulta_soql": {
       "select": "anio, numeromes as mes_num, nombreniveldos as categoria, sum(aforovigente) as aforo_vigente, sum(recaudoefectivoacumulado) as recaudo\n",
       "group": "anio, mes_num, categoria",
@@ -5969,6 +5969,69 @@
       "aforo_vigente": 19729593616098.0,
       "recaudo": 19288233761398.82,
       "pct_recaudado": 97.8
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "categoria": "CONTRIBUCIONES PARAFISCALES DE LA NACIÓN",
+      "aforo_vigente": 4263020043872.0,
+      "recaudo": 4021003079266.16,
+      "pct_recaudado": 94.3
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "categoria": "CONTRIBUCIONES PARAFISCALES DE LOS ESTABLECIMIENTOS PÚBLICOS",
+      "aforo_vigente": 6418058562732.0,
+      "recaudo": 5921640128630.34,
+      "pct_recaudado": 92.3
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "categoria": "FONDOS ESPECIALES DE LA NACIÓN",
+      "aforo_vigente": 17423862746560.0,
+      "recaudo": 17445603275465.5,
+      "pct_recaudado": 100.1
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "categoria": "FONDOS ESPECIALES ESTABLECIMIENTOS PÚBLICOS",
+      "aforo_vigente": 999600456849.0,
+      "recaudo": 1546103826099.55,
+      "pct_recaudado": 154.7
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "categoria": "INGRESOS CORRIENTES DE LA NACIÓN",
+      "aforo_vigente": 318257431460309.0,
+      "recaudo": 278855792900786.3,
+      "pct_recaudado": 87.6
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "categoria": "RECURSOS DE CAPITAL DE LA NACIÓN",
+      "aforo_vigente": 172081836052625.0,
+      "recaudo": 159126279554687.72,
+      "pct_recaudado": 92.5
+    },
+    {
+      "anio": "2026",
+      "mes": "Noviembre",
+      "mes_num": 11,
+      "categoria": "RECURSOS PROPIOS DE ESTABLECIMIENTOS PÚBLICOS",
+      "aforo_vigente": 19113889883919.14,
+      "recaudo": 20593895230735.14,
+      "pct_recaudado": 107.7
     }
   ]
 }
