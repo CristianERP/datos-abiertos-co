@@ -4,7 +4,7 @@
     "ministerio": "Ministerio de Hacienda y Crédito Público",
     "dataset_id": "5phs-yqfw",
     "fuente": "https://www.datos.gov.co/d/5phs-yqfw",
-    "fetched_at": "2026-12-28T20:41:30.164135+00:00",
+    "fetched_at": "2026-12-29T17:48:50.583903+00:00",
     "row_count": 2976,
     "consulta_soql": {
       "select": "anio, nombremes, sector, sum(apropiacionvigente) as apropiacion_vigente, sum(compromisos) as compromisos, sum(obligaciones) as obligaciones, sum(pagos) as pagos\n",
